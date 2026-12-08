@@ -4,8 +4,8 @@
   "description": "This is a ebook api project",
   "main": "index.js",
   "scripts": {
-    "dev": "node init && nodemon --legacy-watch src/server.ts",
-    "build": "node init && tsc --build"
+    "dev": "nodemon --legacy-watch src/server.ts",
+    "build": "tsc --build"
   },
   "author": "Ahsan Zahoor <ahsanzahoor@gmail.com>",
   "license": "ISC",
